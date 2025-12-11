@@ -10,4 +10,79 @@ public class Vol {
     protected Pilote pilote;
     protected List<PersonnelCabine> personnelCabine;
 
+    public Vol(String numeroVol, Aeroport aeroportDepart, Aeroport aeroportArrivee,
+               String date, String heure, Avion avion, Pilote pilote, List<PersonnelCabine> personnelCabine) {
+        this.numeroVol = numeroVol;
+        this.aeroportDepart = aeroportDepart;
+        this.aeroportArrivee = aeroportArrivee;
+        this.date = date;
+        this.heure = heure;
+        this.avion = avion;
+        this.pilote = pilote;
+        this.personnelCabine = personnelCabine;
+    }
+    public String getNumeroVol() {
+        return numeroVol;
+    }
+
+    public void setNumeroVol(String numeroVol) {
+        this.numeroVol = numeroVol;
+    }
+
+    public Aeroport getAeroportDepart() {
+        return aeroportDepart;
+    }
+
+    public void setAeroportDepart(Aeroport aeroportDepart) {
+        this.aeroportDepart = aeroportDepart;
+    }
+
+    public Aeroport getAeroportArrivee() {
+        return aeroportArrivee;
+    }
+
+    public void setAeroportArrivee(Aeroport aeroportArrivee) {
+        this.aeroportArrivee = aeroportArrivee;
+    }
+
+    public String getDate() {
+        return date;
+    }
+
+    public void setDate(String date) {
+        this.date = date;
+    }
+
+    public String getHeure() {
+        return heure;
+    }
+
+    public void setHeure(String heure) {
+        this.heure = heure;
+    }
+
+    public Avion getAvion() {
+        return avion;
+    }
+
+    public void setAvion(Avion avion) {
+        this.avion = avion;
+    }
+
+    public Pilote getPilote() {
+        return pilote;
+    }
+
+    public void setPilote(Pilote pilote) {
+        this.pilote = pilote;
+    }
+
+    public List<PersonnelCabine> getPersonnelCabine() {
+        return personnelCabine;
+    }
+
+    public void setPersonnelCabine(List<PersonnelCabine> personnelCabine) {
+        this.personnelCabine = personnelCabine;
+    }
+
 }
