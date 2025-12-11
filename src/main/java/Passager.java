@@ -30,4 +30,8 @@ public class Passager extends Personne {
         }
         return false;
     }
+    public String getNumPasseport() {
+        return numPasseport;
+    }
+
 }

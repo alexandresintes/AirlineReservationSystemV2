@@ -2,6 +2,8 @@ import java.io.BufferedReader;
 import java.io.FileReader;
 import java.util.ArrayList;
 import java.util.List;
+import java.io.BufferedWriter;
+import java.io.FileWriter;
 
 public class Compagnie {
 
@@ -35,4 +37,21 @@ public class Compagnie {
             System.out.println("Erreur lecture fichier : " + e.getMessage());
         }
     }
+
+    public void saveReservationFile(String filePath, Reservation reservation) {
+        try (BufferedWriter bw = new BufferedWriter(new FileWriter(filePath, true))) {
+
+            String ligne = reservation.getPassager().getNumPasseport() + "," +
+                    reservation.getPassager().getNom() + "," +
+                    reservation.getPassager().getPrenom() + "," +
+                    reservation.getVol().getNumeroVol();
+
+            bw.write(ligne);
+            bw.newLine();
+
+        } catch (Exception e) {
+            System.out.println("Erreur écriture fichier : " + e.getMessage());
+        }
+}
+
 }
