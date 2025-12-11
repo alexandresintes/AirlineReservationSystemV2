@@ -17,4 +17,17 @@ public class Passager extends Personne {
         reservations.add(reservation);
         return reservation;
     }
+    public List<Reservation> obtenirReservations() {
+        return reservations;
+    }
+
+    public boolean annulerReservation(String numReservation) {
+        for (Reservation reservation : reservations) {
+            if (reservation.getNumReservation().equals(numReservation)) {
+                reservations.remove(reservation);
+                return true;
+            }
+        }
+        return false;
+    }
 }
