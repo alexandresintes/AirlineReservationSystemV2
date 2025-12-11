@@ -85,4 +85,33 @@ public class Vol {
         this.personnelCabine = personnelCabine;
     }
 
+    public void affecterVol(Avion avion, Pilote pilote, List<PersonnelCabine> personnelCabine) {
+        this.avion = avion;
+        this.pilote = pilote;
+        this.personnelCabine =personnelCabine;
+    }
+
+    public String obtenirVol() {
+        return "Vol" + numeroVol + " : " + aeroportDepart.getCode() + " -> " + aeroportArrivee.getCode() + " le " + date + " à " + heure;
+
+    }
+
+    public static void planifierVol(List<Vol> listeVols, Vol vol) {
+        listeVols.add(vol);
+    }
+
+    public static boolean annulerVol(List<Vol> listeVols, String numeroVol) {
+        for (Vol v : listeVols) {
+            if (v.getNumeroVol().equals(numeroVol)) {
+                listeVols.remove(v);
+                return true;
+
+            }
+
+        }
+        return false;
+
+    }
+
+
 }
